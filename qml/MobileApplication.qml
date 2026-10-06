@@ -202,6 +202,9 @@ Window {
         id: popupParrotWatering
         device: appWindow.selectedDevice
     }
+    PopupRestoreBackup {
+        id: popupRestoreBackup
+    }
 
     FocusScope {
         id: appContent
