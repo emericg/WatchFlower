@@ -349,6 +349,9 @@ ApplicationWindow {
         id: popupParrotWatering
         device: selectedDevice
     }
+    PopupRestoreBackup {
+        id: popupRestoreBackup
+    }
 
     DesktopHeader {
         id: appHeader

@@ -1536,6 +1536,11 @@
         <source>Please &lt;b&gt;enable Bluetooth&lt;/b&gt; on your device in order to use the application.</source>
         <translation>請在您的裝置上&lt;b&gt;啟動藍牙&lt;/b&gt;以使用本應用程式。</translation>
     </message>
+    <message>
+        <location filename="../qml/components/ItemNoBluetooth.qml" line="124"/>
+        <source>Restore a backup</source>
+        <translation type="unfinished">還原備份</translation>
+    </message>
 </context>
 <context>
     <name>ItemNoData</name>
@@ -1573,6 +1578,11 @@
         <location filename="../qml/components/ItemNoDevice.qml" line="109"/>
         <source>Please keep your device &lt;b&gt;close&lt;/b&gt; to the sensors you want to scan.</source>
         <translation>請讓您的裝置&lt;b&gt;靠近&lt;/b&gt;您要偵測的傳感器。</translation>
+    </message>
+    <message>
+        <location filename="../qml/components/ItemNoDevice.qml" line="96"/>
+        <source>Restore a backup</source>
+        <translation type="unfinished">還原備份</translation>
     </message>
 </context>
 <context>
@@ -1643,6 +1653,11 @@
         <location filename="../qml/components/ItemNoPermissions.qml" line="209"/>
         <source>Official information</source>
         <translation>官方公布</translation>
+    </message>
+    <message>
+        <location filename="../qml/components/ItemNoPermissions.qml" line="234"/>
+        <source>Restore a backup</source>
+        <translation type="unfinished">還原備份</translation>
     </message>
 </context>
 <context>
@@ -2858,6 +2873,106 @@
     </message>
 </context>
 <context>
+    <name>PopupRestoreBackup</name>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="56"/>
+        <source>Could not read this file.</source>
+        <translation type="unfinished">無法讀取此檔案。</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="57"/>
+        <source>This backup was made by a newer version of WatchFlower. Update the app and try again.</source>
+        <translation type="unfinished">此備份由較新版本的 WatchFlower 建立。請更新應用程式後再試一次。</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="58"/>
+        <source>This backup is from an older version of WatchFlower and can&apos;t be restored.</source>
+        <translation type="unfinished">此備份來自舊版本的 WatchFlower，無法還原。</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="59"/>
+        <source>This is not a WatchFlower backup.</source>
+        <translation type="unfinished">這不是 WatchFlower 備份。</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="93"/>
+        <source>Restore failed. Your current data was not changed.</source>
+        <translation type="unfinished">還原失敗。您目前的資料未被變更。</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="105"/>
+        <source>Open backup</source>
+        <translation type="unfinished">開啟備份</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="109"/>
+        <source>WatchFlower backup (*.db)</source>
+        <translation type="unfinished">WatchFlower 備份 (*.db)</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="109"/>
+        <source>All files (*)</source>
+        <translation type="unfinished">所有檔案 (*)</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="169"/>
+        <source>Restore this backup?</source>
+        <translation type="unfinished">還原此備份？</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="190"/>
+        <source>Created on %1 with WatchFlower %2</source>
+        <translation type="unfinished">建立於 %1，WatchFlower %2</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="202"/>
+        <source>%n sensor(s)</source>
+        <translation type="unfinished">
+            <numerusform>%n個傳感器</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="214"/>
+        <source>History from %1 to %2</source>
+        <translation type="unfinished">歷史記錄：%1 至 %2</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="234"/>
+        <source>Sensors, plants and history</source>
+        <translation type="unfinished">傳感器、植物和歷史記錄</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="239"/>
+        <source>App settings</source>
+        <translation type="unfinished">應用程式設定</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="251"/>
+        <source>Your current sensors, plants and history will be replaced.</source>
+        <translation type="unfinished">您目前的傳感器、植物和歷史記錄將被取代。</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="263"/>
+        <source>Restoring…</source>
+        <translation type="unfinished">正在還原…</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="287"/>
+        <source>Cancel</source>
+        <translation type="unfinished">取消</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="298"/>
+        <source>Restore</source>
+        <translation type="unfinished">還原</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="311"/>
+        <source>Close</source>
+        <translation type="unfinished">關閉</translation>
+    </message>
+</context>
+<context>
     <name>ScreenAbout</name>
     <message>
         <location filename="../qml/ScreenAbout.qml" line="127"/>
@@ -3254,6 +3369,56 @@
         <location filename="../qml/ScreenSettings.qml" line="1343"/>
         <source>Export file</source>
         <translation>導出檔案</translation>
+    </message>
+    <message>
+        <location filename="../qml/ScreenSettings.qml" line="1353"/>
+        <source>Backup</source>
+        <translation type="unfinished">備份</translation>
+    </message>
+    <message>
+        <location filename="../qml/ScreenSettings.qml" line="1374"/>
+        <source>Save all your sensors, plants, history and settings into one file, to move them to another phone or computer.</source>
+        <translation type="unfinished">將所有傳感器、植物、歷史記錄和設定儲存到一個檔案中，以便轉移到另一部手機或電腦。</translation>
+    </message>
+    <message>
+        <location filename="../qml/ScreenSettings.qml" line="1402"/>
+        <source>Back up</source>
+        <translation type="unfinished">建立備份</translation>
+    </message>
+    <message>
+        <location filename="../qml/ScreenSettings.qml" line="1415"/>
+        <source>Backing up…</source>
+        <translation type="unfinished">正在備份…</translation>
+    </message>
+    <message>
+        <location filename="../qml/ScreenSettings.qml" line="1428"/>
+        <source>Save backup</source>
+        <translation type="unfinished">儲存備份</translation>
+    </message>
+    <message>
+        <location filename="../qml/ScreenSettings.qml" line="1430"/>
+        <source>Backup saved</source>
+        <translation type="unfinished">備份已儲存</translation>
+    </message>
+    <message>
+        <location filename="../qml/ScreenSettings.qml" line="1434"/>
+        <source>Backup failed</source>
+        <translation type="unfinished">備份失敗</translation>
+    </message>
+    <message>
+        <location filename="../qml/ScreenSettings.qml" line="1445"/>
+        <source>Restore</source>
+        <translation type="unfinished">還原</translation>
+    </message>
+    <message>
+        <location filename="../qml/ScreenSettings.qml" line="1454"/>
+        <source>WatchFlower backup (*.db)</source>
+        <translation type="unfinished">WatchFlower 備份 (*.db)</translation>
+    </message>
+    <message>
+        <location filename="../qml/ScreenSettings.qml" line="1454"/>
+        <source>All files (*)</source>
+        <translation type="unfinished">所有檔案 (*)</translation>
     </message>
 </context>
 <context>

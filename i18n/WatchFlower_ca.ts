@@ -1170,6 +1170,11 @@
         <source>Please &lt;b&gt;enable Bluetooth&lt;/b&gt; on your device in order to use the application.</source>
         <translation>&lt;b&gt;Activeu el Bluetooth&lt;/b&gt; del dispositiu per fer servir l&apos;aplicació.</translation>
     </message>
+    <message>
+        <location filename="../qml/components/ItemNoBluetooth.qml" line="124"/>
+        <source>Restore a backup</source>
+        <translation type="unfinished">Restaura una còpia de seguretat</translation>
+    </message>
 </context>
 <context>
     <name>ItemNoData</name>
@@ -1195,6 +1200,11 @@
         <location filename="../qml/components/ItemNoDevice.qml" line="109"/>
         <source>Please keep your device &lt;b&gt;close&lt;/b&gt; to the sensors you want to scan.</source>
         <translation>Mantingueu el dispositiu &lt;b&gt;a prop&lt;/b&gt; dels sensors que voleu cercar.</translation>
+    </message>
+    <message>
+        <location filename="../qml/components/ItemNoDevice.qml" line="96"/>
+        <source>Restore a backup</source>
+        <translation type="unfinished">Restaura una còpia de seguretat</translation>
     </message>
 </context>
 <context>
@@ -1254,6 +1264,11 @@
         <location filename="../qml/components/ItemNoPermissions.qml" line="209"/>
         <source>Official information</source>
         <translation>Informació oficial</translation>
+    </message>
+    <message>
+        <location filename="../qml/components/ItemNoPermissions.qml" line="234"/>
+        <source>Restore a backup</source>
+        <translation type="unfinished">Restaura una còpia de seguretat</translation>
     </message>
 </context>
 <context>
@@ -2391,6 +2406,107 @@
     </message>
 </context>
 <context>
+    <name>PopupRestoreBackup</name>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="56"/>
+        <source>Could not read this file.</source>
+        <translation type="unfinished">No s&apos;ha pogut llegir aquest fitxer.</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="57"/>
+        <source>This backup was made by a newer version of WatchFlower. Update the app and try again.</source>
+        <translation type="unfinished">Aquesta còpia de seguretat s&apos;ha fet amb una versió més nova de WatchFlower. Actualitzeu l&apos;aplicació i torneu-ho a provar.</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="58"/>
+        <source>This backup is from an older version of WatchFlower and can&apos;t be restored.</source>
+        <translation type="unfinished">Aquesta còpia de seguretat és d&apos;una versió antiga de WatchFlower i no es pot restaurar.</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="59"/>
+        <source>This is not a WatchFlower backup.</source>
+        <translation type="unfinished">Això no és una còpia de seguretat de WatchFlower.</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="93"/>
+        <source>Restore failed. Your current data was not changed.</source>
+        <translation type="unfinished">No s&apos;ha pogut restaurar. Les vostres dades actuals no s&apos;han modificat.</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="105"/>
+        <source>Open backup</source>
+        <translation type="unfinished">Obre una còpia de seguretat</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="109"/>
+        <source>WatchFlower backup (*.db)</source>
+        <translation type="unfinished">Còpia de seguretat de WatchFlower (*.db)</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="109"/>
+        <source>All files (*)</source>
+        <translation type="unfinished">Tots els fitxers (*)</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="169"/>
+        <source>Restore this backup?</source>
+        <translation type="unfinished">Voleu restaurar aquesta còpia de seguretat?</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="190"/>
+        <source>Created on %1 with WatchFlower %2</source>
+        <translation type="unfinished">Creada el %1 amb WatchFlower %2</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="202"/>
+        <source>%n sensor(s)</source>
+        <translation type="unfinished">
+            <numerusform>%n sensor</numerusform>
+            <numerusform>%n sensors</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="214"/>
+        <source>History from %1 to %2</source>
+        <translation type="unfinished">Historial del %1 al %2</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="234"/>
+        <source>Sensors, plants and history</source>
+        <translation type="unfinished">Sensors, plantes i historial</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="239"/>
+        <source>App settings</source>
+        <translation type="unfinished">Configuració de l&apos;aplicació</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="251"/>
+        <source>Your current sensors, plants and history will be replaced.</source>
+        <translation type="unfinished">Se substituiran els vostres sensors, plantes i historial actuals.</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="263"/>
+        <source>Restoring…</source>
+        <translation type="unfinished">S&apos;està restaurant…</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="287"/>
+        <source>Cancel</source>
+        <translation type="unfinished">Cancel·la</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="298"/>
+        <source>Restore</source>
+        <translation type="unfinished">Restaura</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="311"/>
+        <source>Close</source>
+        <translation type="unfinished">Tanca</translation>
+    </message>
+</context>
+<context>
     <name>ScreenAbout</name>
     <message>
         <location filename="../qml/ScreenAbout.qml" line="127"/>
@@ -2783,6 +2899,56 @@
         <location filename="../qml/ScreenSettings.qml" line="1343"/>
         <source>Export file</source>
         <translation>Exporta el fitxer</translation>
+    </message>
+    <message>
+        <location filename="../qml/ScreenSettings.qml" line="1353"/>
+        <source>Backup</source>
+        <translation type="unfinished">Còpia de seguretat</translation>
+    </message>
+    <message>
+        <location filename="../qml/ScreenSettings.qml" line="1374"/>
+        <source>Save all your sensors, plants, history and settings into one file, to move them to another phone or computer.</source>
+        <translation type="unfinished">Deseu tots els vostres sensors, plantes, historial i configuració en un sol fitxer, per traslladar-los a un altre telèfon o ordinador.</translation>
+    </message>
+    <message>
+        <location filename="../qml/ScreenSettings.qml" line="1402"/>
+        <source>Back up</source>
+        <translation type="unfinished">Fes una còpia</translation>
+    </message>
+    <message>
+        <location filename="../qml/ScreenSettings.qml" line="1415"/>
+        <source>Backing up…</source>
+        <translation type="unfinished">S&apos;està fent la còpia…</translation>
+    </message>
+    <message>
+        <location filename="../qml/ScreenSettings.qml" line="1428"/>
+        <source>Save backup</source>
+        <translation type="unfinished">Desa la còpia de seguretat</translation>
+    </message>
+    <message>
+        <location filename="../qml/ScreenSettings.qml" line="1430"/>
+        <source>Backup saved</source>
+        <translation type="unfinished">S&apos;ha desat la còpia</translation>
+    </message>
+    <message>
+        <location filename="../qml/ScreenSettings.qml" line="1434"/>
+        <source>Backup failed</source>
+        <translation type="unfinished">No s&apos;ha pogut fer la còpia</translation>
+    </message>
+    <message>
+        <location filename="../qml/ScreenSettings.qml" line="1445"/>
+        <source>Restore</source>
+        <translation type="unfinished">Restaura</translation>
+    </message>
+    <message>
+        <location filename="../qml/ScreenSettings.qml" line="1454"/>
+        <source>WatchFlower backup (*.db)</source>
+        <translation type="unfinished">Còpia de seguretat de WatchFlower (*.db)</translation>
+    </message>
+    <message>
+        <location filename="../qml/ScreenSettings.qml" line="1454"/>
+        <source>All files (*)</source>
+        <translation type="unfinished">Tots els fitxers (*)</translation>
     </message>
 </context>
 <context>

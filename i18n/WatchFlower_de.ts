@@ -1373,6 +1373,11 @@
         <source>Please &lt;b&gt;enable Bluetooth&lt;/b&gt; on your device in order to use the application.</source>
         <translation>Bitte &lt;b&gt;aktivieren Sie Bluetooth&lt;/b&gt; auf Ihrem Gerät, um die App zu verwenden.</translation>
     </message>
+    <message>
+        <location filename="../qml/components/ItemNoBluetooth.qml" line="124"/>
+        <source>Restore a backup</source>
+        <translation type="unfinished">Sicherung wiederherstellen</translation>
+    </message>
 </context>
 <context>
     <name>ItemNoData</name>
@@ -1418,6 +1423,11 @@
         <location filename="../qml/components/ItemNoDevice.qml" line="109"/>
         <source>Please keep your device &lt;b&gt;close&lt;/b&gt; to the sensors you want to scan.</source>
         <translation>Bitte halten Sie Ihr Gerät &lt;b&gt;nah&lt;/b&gt; an die Sensoren, nach denen Sie suchen möchten.</translation>
+    </message>
+    <message>
+        <location filename="../qml/components/ItemNoDevice.qml" line="96"/>
+        <source>Restore a backup</source>
+        <translation type="unfinished">Sicherung wiederherstellen</translation>
     </message>
 </context>
 <context>
@@ -1488,6 +1498,11 @@
         <location filename="../qml/components/ItemNoPermissions.qml" line="209"/>
         <source>Official information</source>
         <translation>Offizielle Informationen</translation>
+    </message>
+    <message>
+        <location filename="../qml/components/ItemNoPermissions.qml" line="234"/>
+        <source>Restore a backup</source>
+        <translation type="unfinished">Sicherung wiederherstellen</translation>
     </message>
 </context>
 <context>
@@ -2689,6 +2704,107 @@
     </message>
 </context>
 <context>
+    <name>PopupRestoreBackup</name>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="56"/>
+        <source>Could not read this file.</source>
+        <translation type="unfinished">Diese Datei konnte nicht gelesen werden.</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="57"/>
+        <source>This backup was made by a newer version of WatchFlower. Update the app and try again.</source>
+        <translation type="unfinished">Diese Sicherung wurde mit einer neueren Version von WatchFlower erstellt. Aktualisieren Sie die App und versuchen Sie es erneut.</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="58"/>
+        <source>This backup is from an older version of WatchFlower and can&apos;t be restored.</source>
+        <translation type="unfinished">Diese Sicherung stammt aus einer älteren Version von WatchFlower und kann nicht wiederhergestellt werden.</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="59"/>
+        <source>This is not a WatchFlower backup.</source>
+        <translation type="unfinished">Dies ist keine WatchFlower-Sicherung.</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="93"/>
+        <source>Restore failed. Your current data was not changed.</source>
+        <translation type="unfinished">Wiederherstellung fehlgeschlagen. Ihre aktuellen Daten wurden nicht verändert.</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="105"/>
+        <source>Open backup</source>
+        <translation type="unfinished">Sicherung öffnen</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="109"/>
+        <source>WatchFlower backup (*.db)</source>
+        <translation type="unfinished">WatchFlower-Sicherung (*.db)</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="109"/>
+        <source>All files (*)</source>
+        <translation type="unfinished">Alle Dateien (*)</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="169"/>
+        <source>Restore this backup?</source>
+        <translation type="unfinished">Diese Sicherung wiederherstellen?</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="190"/>
+        <source>Created on %1 with WatchFlower %2</source>
+        <translation type="unfinished">Erstellt am %1 mit WatchFlower %2</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="202"/>
+        <source>%n sensor(s)</source>
+        <translation type="unfinished">
+            <numerusform>%n Sensor</numerusform>
+            <numerusform>%n Sensoren</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="214"/>
+        <source>History from %1 to %2</source>
+        <translation type="unfinished">Verlauf vom %1 bis zum %2</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="234"/>
+        <source>Sensors, plants and history</source>
+        <translation type="unfinished">Sensoren, Pflanzen und Verlauf</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="239"/>
+        <source>App settings</source>
+        <translation type="unfinished">App-Einstellungen</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="251"/>
+        <source>Your current sensors, plants and history will be replaced.</source>
+        <translation type="unfinished">Ihre aktuellen Sensoren, Pflanzen und der Verlauf werden ersetzt.</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="263"/>
+        <source>Restoring…</source>
+        <translation type="unfinished">Wird wiederhergestellt…</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="287"/>
+        <source>Cancel</source>
+        <translation type="unfinished">Abbrechen</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="298"/>
+        <source>Restore</source>
+        <translation type="unfinished">Wiederherstellen</translation>
+    </message>
+    <message>
+        <location filename="../qml/popups/PopupRestoreBackup.qml" line="311"/>
+        <source>Close</source>
+        <translation type="unfinished">Schließen</translation>
+    </message>
+</context>
+<context>
     <name>ScreenAbout</name>
     <message>
         <location filename="../qml/ScreenAbout.qml" line="127"/>
@@ -3085,6 +3201,56 @@
         <location filename="../qml/ScreenSettings.qml" line="1343"/>
         <source>Export file</source>
         <translation>Datei exportieren</translation>
+    </message>
+    <message>
+        <location filename="../qml/ScreenSettings.qml" line="1353"/>
+        <source>Backup</source>
+        <translation type="unfinished">Sicherung</translation>
+    </message>
+    <message>
+        <location filename="../qml/ScreenSettings.qml" line="1374"/>
+        <source>Save all your sensors, plants, history and settings into one file, to move them to another phone or computer.</source>
+        <translation type="unfinished">Speichern Sie alle Sensoren, Pflanzen, den Verlauf und die Einstellungen in einer Datei, um sie auf ein anderes Telefon oder einen anderen Computer zu übertragen.</translation>
+    </message>
+    <message>
+        <location filename="../qml/ScreenSettings.qml" line="1402"/>
+        <source>Back up</source>
+        <translation type="unfinished">Sichern</translation>
+    </message>
+    <message>
+        <location filename="../qml/ScreenSettings.qml" line="1415"/>
+        <source>Backing up…</source>
+        <translation type="unfinished">Wird gesichert…</translation>
+    </message>
+    <message>
+        <location filename="../qml/ScreenSettings.qml" line="1428"/>
+        <source>Save backup</source>
+        <translation type="unfinished">Sicherung speichern</translation>
+    </message>
+    <message>
+        <location filename="../qml/ScreenSettings.qml" line="1430"/>
+        <source>Backup saved</source>
+        <translation type="unfinished">Sicherung gespeichert</translation>
+    </message>
+    <message>
+        <location filename="../qml/ScreenSettings.qml" line="1434"/>
+        <source>Backup failed</source>
+        <translation type="unfinished">Sicherung fehlgeschlagen</translation>
+    </message>
+    <message>
+        <location filename="../qml/ScreenSettings.qml" line="1445"/>
+        <source>Restore</source>
+        <translation type="unfinished">Wiederherstellen</translation>
+    </message>
+    <message>
+        <location filename="../qml/ScreenSettings.qml" line="1454"/>
+        <source>WatchFlower backup (*.db)</source>
+        <translation type="unfinished">WatchFlower-Sicherung (*.db)</translation>
+    </message>
+    <message>
+        <location filename="../qml/ScreenSettings.qml" line="1454"/>
+        <source>All files (*)</source>
+        <translation type="unfinished">Alle Dateien (*)</translation>
     </message>
 </context>
 <context>
