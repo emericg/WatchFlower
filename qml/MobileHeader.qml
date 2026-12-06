@@ -252,6 +252,38 @@ Rectangle {
 
             ////
 
+            MouseArea { // filter button
+                width: appHeader.headerHeight
+                height: appHeader.headerHeight
+
+                visible: (appContent.state === "DeviceList")
+
+                onClicked: screenDeviceList.filterView = !screenDeviceList.filterView
+
+                RippleThemed {
+                    anchors.centerIn: parent
+                    width: rippleSize
+                    height: rippleSize
+                    clipRadius: (rippleSize / 2)
+
+                    property int rippleSize: appHeader.headerHeight + 8
+
+                    pressed: parent.pressed
+                    color: Qt.alpha(Theme.colorHeaderHighlight, 0.33)
+                }
+
+                IconSvg {
+                    anchors.centerIn: parent
+                    width: (appHeader.headerHeight / 2)
+                    height: (appHeader.headerHeight / 2)
+
+                    source: "qrc:/IconLibrary/material-symbols/search.svg"
+                    color: Theme.colorHeaderContent
+                }
+            }
+
+            ////
+
             MouseArea { // right button
                 width: appHeader.headerHeight
                 height: appHeader.headerHeight
